@@ -90,6 +90,13 @@ def chunk_pages(pages,
 
             current = carried
             current_length = sum(len(s) for s, _ in current) + max(len(current) - 1, 0)
+
+            # The carried overlap plus a long next sentence could still go
+            # over chunk_size, so drop overlap from the front until it fits.
+            while current and current_length + 1 + len(sentence) > chunk_size:
+                removed, _ = current.pop(0)
+                current_length -= len(removed) + (1 if current else 0)
+
             added_length = len(sentence) + (1 if current else 0)
 
         current.append((sentence, page))

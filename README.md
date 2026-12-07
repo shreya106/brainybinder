@@ -163,7 +163,8 @@ Interactive docs are available at http://127.0.0.1:8000/docs while the backend i
 Problems found while testing, and how they were fixed:
 
 - **2–3 minute responses.** The Gemini SDK was silently retrying "model overloaded" errors. Replaced with a hard timeout, at most two attempts, and an automatic fallback model; quota errors skip straight to the fallback.
-- **Duplicate chunks.** The old chunker could carry an oversized sentence into every following chunk. Long sentences are now split, and overlap is capped by characters.
+- **Redundant chunks.** The old chunker repeated the whole last sentence as overlap. In one paper, the title block (no full stops, so one long "sentence") became chunk 0 and was then repeated at the start of chunk 1, so chunk 0 was fully contained in chunk 1. Overlap is now capped at 150 characters, and over-long sentences are split.
+- **Chunks over the size limit.** The test suite found that carried-over overlap plus a long next sentence could make a chunk exceed the limit (1,004 characters with a 900 limit). Overlap is now trimmed so every chunk fits.
 - **Incomplete summaries.** Summaries used to come from the top 20 search matches, so whole sections were missing. They now read every chunk in order.
 - **Irrelevant context.** Search always returned a fixed number of chunks, however unrelated. A cosine-distance cutoff now filters weak matches, which is also what allows an honest "not in your notes".
 - **Broken words from PDFs.** Line-end hyphenation ("pro- cessed") is re-joined before chunking.
@@ -175,13 +176,25 @@ Problems found while testing, and how they were fixed:
 - Designed as a single-user local app (no accounts or authentication).
 - The Gemini free tier has a small daily request limit per model.
 
+## Testing and evaluation
+
+```bash
+pip install -r requirements-dev.txt
+python -m pytest                          # 64 unit tests, no API calls
+python evaluation/run_eval.py             # retrieval metrics on your real index
+python evaluation/experiments.py          # compare pipelines, chunk sizes, cutoffs
+```
+
+- **Unit tests** (`tests/`) cover text cleaning, chunking (including regression tests for past bugs), summary detection, the relevance cutoff, Gemini retry and fallback rules, and summary caching. They never load the embedding model, touch `vector_store/`, or call Gemini.
+- **Evaluation** (`evaluation/`) scores retrieval on a question set with known answers: hit rate, MRR, how often answers are wrongly cut, and how often off-topic questions correctly get "not in your notes". See [evaluation/README.md](evaluation/README.md).
+
 ## Roadmap
 
 - [ ] Streaming answers (text appears as it's generated)
 - [ ] Answer broad questions from cached document summaries
 - [ ] Save typed or pasted text as a note
 - [ ] OCR for scanned PDFs
-- [ ] Retrieval evaluation set with accuracy metrics
+- [x] Retrieval evaluation set with accuracy metrics
 - [ ] Deployment with a public demo link
 
 ## Author
