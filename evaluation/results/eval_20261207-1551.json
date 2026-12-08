@@ -1,0 +1,705 @@
+{
+  "metrics": {
+    "answerable": 28,
+    "off_topic": 12,
+    "hit@1": 0.4642857142857143,
+    "hit@3": 0.7142857142857143,
+    "hit@5": 0.7857142857142857,
+    "mrr": 0.5875,
+    "hit_distance_median": 0.46737486124038696,
+    "hit_distance_max": 0.7050118446350098,
+    "offtopic_top_distance_min": 0.6979,
+    "offtopic_top_distance_median": 0.8141499999999999,
+    "cutoff": 0.65,
+    "answered": 0.75,
+    "false_not_found": 0.03571428571428571,
+    "offtopic_rejected": 1.0,
+    "avg_kept": 4.178571428571429,
+    "balanced": 0.875
+  },
+  "records": [
+    {
+      "id": "java-01",
+      "type": "answerable",
+      "question": "How can the same Java program run on different operating systems?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.35921573638916016,
+      "distances": [
+        0.3592,
+        0.4685,
+        0.5555,
+        0.5603,
+        0.5938
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-02",
+      "type": "answerable",
+      "question": "What is the difference between the JDK and the JRE?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.3779935836791992,
+      "distances": [
+        0.378,
+        0.5841,
+        0.6159,
+        0.6596,
+        0.6819
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-03",
+      "type": "answerable",
+      "question": "Which four ideas is object-oriented programming in Java built on?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.3578581213951111,
+      "distances": [
+        0.3579,
+        0.4251,
+        0.5187,
+        0.5307,
+        0.6169
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-04",
+      "type": "answerable",
+      "question": "What does it mean when one method call behaves differently for different object types?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.6159769296646118,
+      "distances": [
+        0.616,
+        0.6245,
+        0.7113,
+        0.717,
+        0.7416
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-05",
+      "type": "answerable",
+      "question": "When is a LinkedList better than an ArrayList?",
+      "source": "Java.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.49909836053848267,
+      "distances": [
+        0.3457,
+        0.4991,
+        0.6166,
+        0.6381,
+        0.647
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "java-06",
+      "type": "answerable",
+      "question": "What does Java 8 do when a HashMap bucket gets too crowded?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.3791986107826233,
+      "distances": [
+        0.3792,
+        0.5235,
+        0.6072,
+        0.6225,
+        0.6254
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-07",
+      "type": "answerable",
+      "question": "Which data structure keeps TreeMap keys sorted?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4545442461967468,
+      "distances": [
+        0.4545,
+        0.5875,
+        0.5935,
+        0.6357,
+        0.6366
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-08",
+      "type": "answerable",
+      "question": "How do I stop two threads from changing the same variable at the same time?",
+      "source": "Java.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4618,
+        0.4702,
+        0.4779,
+        0.478,
+        0.4807
+      ],
+      "top_source": "14_threads_concurrency.pdf"
+    },
+    {
+      "id": "java-09",
+      "type": "answerable",
+      "question": "Does marking a variable volatile make updates to it atomic?",
+      "source": "Java.pdf",
+      "first_hit_rank": 4,
+      "hit_distance": 0.5847042798995972,
+      "distances": [
+        0.4808,
+        0.5221,
+        0.5563,
+        0.5847,
+        0.5854
+      ],
+      "top_source": "7_More about C.pdf"
+    },
+    {
+      "id": "java-10",
+      "type": "answerable",
+      "question": "How does Java free memory that is no longer needed?",
+      "source": "Java.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.3971353769302368,
+      "distances": [
+        0.385,
+        0.3881,
+        0.3971,
+        0.4818,
+        0.4968
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "java-11",
+      "type": "answerable",
+      "question": "Why is the heap split into young and old areas?",
+      "source": "Java.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5835,
+        0.5903,
+        0.5911,
+        0.5965,
+        0.6066
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "java-12",
+      "type": "answerable",
+      "question": "Instead of using new, how does Spring give a class the objects it needs?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.36567384004592896,
+      "distances": [
+        0.3657,
+        0.3763,
+        0.6895,
+        0.6897,
+        0.7575
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-13",
+      "type": "answerable",
+      "question": "Which annotations turn a Spring Boot class into HTTP endpoints?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.39348292350769043,
+      "distances": [
+        0.3935,
+        0.4992,
+        0.6409,
+        0.7138,
+        0.7202
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-14",
+      "type": "answerable",
+      "question": "What is the recommended way to manage a pool of worker threads?",
+      "source": "Java.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5008,
+        0.5122,
+        0.5124,
+        0.5165,
+        0.5311
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-01",
+      "type": "answerable",
+      "question": "What tool schedules the chess data collection jobs?",
+      "source": "report.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.42079877853393555,
+      "distances": [
+        0.4143,
+        0.4208,
+        0.4373,
+        0.4403,
+        0.5366
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-02",
+      "type": "answerable",
+      "question": "Why was a cron scheduler a bad fit for the collector?",
+      "source": "report.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.49011659622192383,
+      "distances": [
+        0.4901,
+        0.4965,
+        0.6042,
+        0.6115,
+        0.6336
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-03",
+      "type": "answerable",
+      "question": "Which chess communities on Reddit are being watched?",
+      "source": "report.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.5644521713256836,
+      "distances": [
+        0.525,
+        0.5375,
+        0.5645,
+        0.6445,
+        0.6772
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-04",
+      "type": "answerable",
+      "question": "How often does the system check Reddit for new posts?",
+      "source": "report.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.5102763175964355,
+      "distances": [
+        0.5103,
+        0.549,
+        0.5857,
+        0.5892,
+        0.5957
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-05",
+      "type": "answerable",
+      "question": "How does the collector save 4chan threads before they vanish?",
+      "source": "report.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.511021614074707,
+      "distances": [
+        0.4714,
+        0.511,
+        0.5643,
+        0.5851,
+        0.6092
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-06",
+      "type": "answerable",
+      "question": "How does the system avoid sending Reddit too many requests?",
+      "source": "report.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.39918816089630127,
+      "distances": [
+        0.3992,
+        0.4247,
+        0.511,
+        0.5146,
+        0.5261
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-07",
+      "type": "answerable",
+      "question": "Why are post IDs stored as text rather than numbers?",
+      "source": "report.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.6462,
+        0.6916,
+        0.7022,
+        0.703,
+        0.7346
+      ],
+      "top_source": "13_File IO.pdf"
+    },
+    {
+      "id": "report-08",
+      "type": "answerable",
+      "question": "How many jobs can be processed in parallel?",
+      "source": "report.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.4802054762840271,
+      "distances": [
+        0.4587,
+        0.4802,
+        0.516,
+        0.5227,
+        0.5243
+      ],
+      "top_source": "4_Performance.pdf"
+    },
+    {
+      "id": "report-09",
+      "type": "answerable",
+      "question": "How reliable were the collection jobs?",
+      "source": "report.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.5416140556335449,
+      "distances": [
+        0.5416,
+        0.5858,
+        0.6033,
+        0.643,
+        0.6447
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-10",
+      "type": "answerable",
+      "question": "What stops the same post from being saved twice?",
+      "source": "report.pdf",
+      "first_hit_rank": 5,
+      "hit_distance": 0.7050118446350098,
+      "distances": [
+        0.6555,
+        0.6785,
+        0.6824,
+        0.6988,
+        0.705
+      ],
+      "top_source": "14_threads_concurrency.pdf"
+    },
+    {
+      "id": "report-11",
+      "type": "answerable",
+      "question": "Where does the system run so it stays up all the time?",
+      "source": "report.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5727,
+        0.5926,
+        0.6068,
+        0.6498,
+        0.6591
+      ],
+      "top_source": "12_Exceptional Control Flow.pdf"
+    },
+    {
+      "id": "report-12",
+      "type": "answerable",
+      "question": "Which 4chan boards are collected?",
+      "source": "report.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5154,
+        0.5354,
+        0.591,
+        0.6137,
+        0.6163
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-13",
+      "type": "answerable",
+      "question": "Did the team use an existing Reddit library?",
+      "source": "report.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.6344544887542725,
+      "distances": [
+        0.5918,
+        0.6091,
+        0.6345,
+        0.6457,
+        0.6591
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-14",
+      "type": "answerable",
+      "question": "How fast did the system collect posts after moving to the VM?",
+      "source": "report.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4383288025856018,
+      "distances": [
+        0.4383,
+        0.5691,
+        0.5852,
+        0.5992,
+        0.6522
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "off-01",
+      "type": "off_topic",
+      "question": "explain indian politics",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.832,
+        0.8375,
+        0.8391,
+        0.8509,
+        0.8518
+      ],
+      "top_source": "17_basic_protocol.pdf"
+    },
+    {
+      "id": "off-02",
+      "type": "off_topic",
+      "question": "What is the capital of Australia?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8633,
+        0.872,
+        0.8836,
+        0.8849,
+        0.887
+      ],
+      "top_source": "10.a_software .pdf"
+    },
+    {
+      "id": "off-03",
+      "type": "off_topic",
+      "question": "How do I bake sourdough bread at home?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8324,
+        0.8326,
+        0.8358,
+        0.8428,
+        0.855
+      ],
+      "top_source": "10.b_software.pdf"
+    },
+    {
+      "id": "off-04",
+      "type": "off_topic",
+      "question": "Explain how photosynthesis works in plants",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.7472,
+        0.7501,
+        0.7519,
+        0.7526,
+        0.7566
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "off-05",
+      "type": "off_topic",
+      "question": "Who won the football World Cup in 2018?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8307,
+        0.8365,
+        0.8495,
+        0.8499,
+        0.8512
+      ],
+      "top_source": "3_stream_cipher.pdf"
+    },
+    {
+      "id": "off-06",
+      "type": "off_topic",
+      "question": "Recommend a good romantic comedy movie for tonight",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8823,
+        0.8883,
+        0.8891,
+        0.8892,
+        0.8895
+      ],
+      "top_source": "2_crypto_basics.pdf"
+    },
+    {
+      "id": "off-07",
+      "type": "off_topic",
+      "question": "How often should I water a cactus?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8259,
+        0.8412,
+        0.8462,
+        0.8649,
+        0.8694
+      ],
+      "top_source": "13_web_security.pdf"
+    },
+    {
+      "id": "off-08",
+      "type": "off_topic",
+      "question": "What are the symptoms of a common cold?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.7337,
+        0.7859,
+        0.7887,
+        0.7964,
+        0.7982
+      ],
+      "top_source": "12_malware.pdf"
+    },
+    {
+      "id": "off-09",
+      "type": "off_topic",
+      "question": "What are the best hiking trails in Colorado?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8024,
+        0.8038,
+        0.8139,
+        0.8349,
+        0.8457
+      ],
+      "top_source": "11_Software_Mitigation.pdf"
+    },
+    {
+      "id": "off-10",
+      "type": "off_topic",
+      "question": "How do I tie a tie?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.7594,
+        0.7709,
+        0.7782,
+        0.7964,
+        0.798
+      ],
+      "top_source": "17_basic_protocol.pdf"
+    },
+    {
+      "id": "off-11",
+      "type": "off_topic",
+      "question": "Give me a recipe for paneer butter masala",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.7935,
+        0.8088,
+        0.8204,
+        0.831,
+        0.8323
+      ],
+      "top_source": "3_stream_cipher.pdf"
+    },
+    {
+      "id": "off-12",
+      "type": "off_topic",
+      "question": "How many players are on a basketball team?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.6979,
+        0.7793,
+        0.7803,
+        0.7817,
+        0.8167
+      ],
+      "top_source": "12_Exceptional Control Flow.pdf"
+    }
+  ],
+  "retrieval_ms": [
+    5.512917065061629,
+    5.7899580569937825,
+    5.8402500580996275,
+    5.850792047567666,
+    5.998290958814323,
+    6.016458966769278,
+    6.019250024110079,
+    6.040042033419013,
+    6.2575830379500985,
+    6.293041980825365,
+    6.310625001788139,
+    6.503915996290743,
+    6.687290966510773,
+    6.837291992269456,
+    7.070583989843726,
+    7.187458919361234,
+    7.981374976225197,
+    8.144874940626323,
+    8.168249973095953,
+    8.735708077438176,
+    9.044624981470406,
+    9.670083993114531,
+    10.034709004685283,
+    10.171709000132978,
+    10.923916008323431,
+    11.113165994174778,
+    11.130625032819808,
+    11.341291945427656,
+    11.740957968868315,
+    12.33220798894763,
+    18.7990409322083,
+    20.93695802614093,
+    20.965542062185705,
+    21.32725005503744,
+    22.413457976654172,
+    23.043124936521053,
+    23.293291102163494,
+    23.770499974489212,
+    24.389500031247735,
+    29.618624947033823
+  ],
+  "llm": []
+}

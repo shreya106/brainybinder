@@ -1,0 +1,2099 @@
+{
+  "metrics": {
+    "answerable": 110,
+    "off_topic": 12,
+    "hit@1": 0.4818181818181818,
+    "hit@3": 0.7090909090909091,
+    "hit@5": 0.7454545454545455,
+    "mrr": 0.5854545454545456,
+    "hit_distance_median": 0.43507495522499084,
+    "hit_distance_max": 0.7050118446350098,
+    "offtopic_top_distance_min": 0.6979,
+    "offtopic_top_distance_median": 0.8141499999999999,
+    "cutoff": 0.65,
+    "answered": 0.7363636363636363,
+    "false_not_found": 0.00909090909090909,
+    "offtopic_rejected": 1.0,
+    "avg_kept": 4.6,
+    "balanced": 0.8681818181818182
+  },
+  "records": [
+    {
+      "id": "java-01",
+      "type": "answerable",
+      "question": "How can the same Java program run on different operating systems?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.35921573638916016,
+      "distances": [
+        0.3592,
+        0.4685,
+        0.5555,
+        0.5603,
+        0.5938
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-02",
+      "type": "answerable",
+      "question": "What is the difference between the JDK and the JRE?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.3779935836791992,
+      "distances": [
+        0.378,
+        0.5841,
+        0.6159,
+        0.6596,
+        0.6819
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-03",
+      "type": "answerable",
+      "question": "Which four ideas is object-oriented programming in Java built on?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.3578581213951111,
+      "distances": [
+        0.3579,
+        0.4251,
+        0.5187,
+        0.5307,
+        0.6169
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-04",
+      "type": "answerable",
+      "question": "What does it mean when one method call behaves differently for different object types?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.6159769296646118,
+      "distances": [
+        0.616,
+        0.6245,
+        0.7113,
+        0.717,
+        0.7416
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-05",
+      "type": "answerable",
+      "question": "When is a LinkedList better than an ArrayList?",
+      "source": "Java.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.49909836053848267,
+      "distances": [
+        0.3457,
+        0.4991,
+        0.6166,
+        0.6381,
+        0.647
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "java-06",
+      "type": "answerable",
+      "question": "What does Java 8 do when a HashMap bucket gets too crowded?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.3791986107826233,
+      "distances": [
+        0.3792,
+        0.5235,
+        0.6072,
+        0.6225,
+        0.6254
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-07",
+      "type": "answerable",
+      "question": "Which data structure keeps TreeMap keys sorted?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4545442461967468,
+      "distances": [
+        0.4545,
+        0.5875,
+        0.5935,
+        0.6357,
+        0.6366
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-08",
+      "type": "answerable",
+      "question": "How do I stop two threads from changing the same variable at the same time?",
+      "source": "Java.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4618,
+        0.4702,
+        0.4779,
+        0.478,
+        0.4807
+      ],
+      "top_source": "14_threads_concurrency.pdf"
+    },
+    {
+      "id": "java-09",
+      "type": "answerable",
+      "question": "Does marking a variable volatile make updates to it atomic?",
+      "source": "Java.pdf",
+      "first_hit_rank": 4,
+      "hit_distance": 0.5847042798995972,
+      "distances": [
+        0.4808,
+        0.5221,
+        0.5563,
+        0.5847,
+        0.5854
+      ],
+      "top_source": "7_More about C.pdf"
+    },
+    {
+      "id": "java-10",
+      "type": "answerable",
+      "question": "How does Java free memory that is no longer needed?",
+      "source": "Java.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.3971353769302368,
+      "distances": [
+        0.385,
+        0.3881,
+        0.3971,
+        0.4818,
+        0.4968
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "java-11",
+      "type": "answerable",
+      "question": "Why is the heap split into young and old areas?",
+      "source": "Java.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5835,
+        0.5903,
+        0.5911,
+        0.5965,
+        0.6066
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "java-12",
+      "type": "answerable",
+      "question": "Instead of using new, how does Spring give a class the objects it needs?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.36567384004592896,
+      "distances": [
+        0.3657,
+        0.3763,
+        0.6895,
+        0.6897,
+        0.7575
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-13",
+      "type": "answerable",
+      "question": "Which annotations turn a Spring Boot class into HTTP endpoints?",
+      "source": "Java.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.39348292350769043,
+      "distances": [
+        0.3935,
+        0.4992,
+        0.6409,
+        0.7138,
+        0.7202
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "java-14",
+      "type": "answerable",
+      "question": "What is the recommended way to manage a pool of worker threads?",
+      "source": "Java.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5008,
+        0.5122,
+        0.5124,
+        0.5165,
+        0.5311
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-01",
+      "type": "answerable",
+      "question": "What tool schedules the chess data collection jobs?",
+      "source": "report.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.42079877853393555,
+      "distances": [
+        0.4143,
+        0.4208,
+        0.4373,
+        0.4403,
+        0.5366
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-02",
+      "type": "answerable",
+      "question": "Why was a cron scheduler a bad fit for the collector?",
+      "source": "report.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.49011659622192383,
+      "distances": [
+        0.4901,
+        0.4965,
+        0.6042,
+        0.6115,
+        0.6336
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-03",
+      "type": "answerable",
+      "question": "Which chess communities on Reddit are being watched?",
+      "source": "report.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.5644521713256836,
+      "distances": [
+        0.525,
+        0.5375,
+        0.5645,
+        0.6445,
+        0.6772
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-04",
+      "type": "answerable",
+      "question": "How often does the system check Reddit for new posts?",
+      "source": "report.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.5102763175964355,
+      "distances": [
+        0.5103,
+        0.549,
+        0.5857,
+        0.5892,
+        0.5957
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-05",
+      "type": "answerable",
+      "question": "How does the collector save 4chan threads before they vanish?",
+      "source": "report.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.511021614074707,
+      "distances": [
+        0.4714,
+        0.511,
+        0.5643,
+        0.5851,
+        0.6092
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-06",
+      "type": "answerable",
+      "question": "How does the system avoid sending Reddit too many requests?",
+      "source": "report.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.39918816089630127,
+      "distances": [
+        0.3992,
+        0.4247,
+        0.511,
+        0.5146,
+        0.5261
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-07",
+      "type": "answerable",
+      "question": "Why are post IDs stored as text rather than numbers?",
+      "source": "report.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.6462,
+        0.6916,
+        0.7022,
+        0.703,
+        0.7346
+      ],
+      "top_source": "13_File IO.pdf"
+    },
+    {
+      "id": "report-08",
+      "type": "answerable",
+      "question": "How many jobs can be processed in parallel?",
+      "source": "report.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.4802054762840271,
+      "distances": [
+        0.4587,
+        0.4802,
+        0.516,
+        0.5227,
+        0.5243
+      ],
+      "top_source": "4_Performance.pdf"
+    },
+    {
+      "id": "report-09",
+      "type": "answerable",
+      "question": "How reliable were the collection jobs?",
+      "source": "report.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.5416140556335449,
+      "distances": [
+        0.5416,
+        0.5858,
+        0.6033,
+        0.643,
+        0.6447
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-10",
+      "type": "answerable",
+      "question": "What stops the same post from being saved twice?",
+      "source": "report.pdf",
+      "first_hit_rank": 5,
+      "hit_distance": 0.7050118446350098,
+      "distances": [
+        0.6555,
+        0.6785,
+        0.6824,
+        0.6988,
+        0.705
+      ],
+      "top_source": "14_threads_concurrency.pdf"
+    },
+    {
+      "id": "report-11",
+      "type": "answerable",
+      "question": "Where does the system run so it stays up all the time?",
+      "source": "report.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5727,
+        0.5926,
+        0.6068,
+        0.6498,
+        0.6591
+      ],
+      "top_source": "12_Exceptional Control Flow.pdf"
+    },
+    {
+      "id": "report-12",
+      "type": "answerable",
+      "question": "Which 4chan boards are collected?",
+      "source": "report.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5154,
+        0.5354,
+        0.591,
+        0.6137,
+        0.6163
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-13",
+      "type": "answerable",
+      "question": "Did the team use an existing Reddit library?",
+      "source": "report.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.6344544887542725,
+      "distances": [
+        0.5918,
+        0.6091,
+        0.6345,
+        0.6457,
+        0.6591
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "report-14",
+      "type": "answerable",
+      "question": "How fast did the system collect posts after moving to the VM?",
+      "source": "report.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4383288025856018,
+      "distances": [
+        0.4383,
+        0.5691,
+        0.5852,
+        0.5992,
+        0.6522
+      ],
+      "top_source": "report.pdf"
+    },
+    {
+      "id": "cb-01",
+      "type": "answerable",
+      "question": "Why should a cipher's security depend only on keeping the key secret, not the algorithm?",
+      "source": "2_crypto_basics.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.403381884098053,
+      "distances": [
+        0.4034,
+        0.5292,
+        0.5569,
+        0.6029,
+        0.6124
+      ],
+      "top_source": "2_crypto_basics.pdf"
+    },
+    {
+      "id": "cb-02",
+      "type": "answerable",
+      "question": "How can you break a shift cipher when you know it only has a few possible keys?",
+      "source": "2_crypto_basics.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.44562214612960815,
+      "distances": [
+        0.4456,
+        0.4465,
+        0.476,
+        0.4942,
+        0.5054
+      ],
+      "top_source": "2_crypto_basics.pdf"
+    },
+    {
+      "id": "cb-03",
+      "type": "answerable",
+      "question": "How can I crack a substitution cipher without trying every key?",
+      "source": "2_crypto_basics.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.4801902174949646,
+      "distances": [
+        0.4616,
+        0.4664,
+        0.4802,
+        0.4955,
+        0.5335
+      ],
+      "top_source": "2_crypto_basics.pdf"
+    },
+    {
+      "id": "cb-04",
+      "type": "answerable",
+      "question": "Under what conditions is a one-time pad actually secure?",
+      "source": "2_crypto_basics.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.38226741552352905,
+      "distances": [
+        0.3823,
+        0.5557,
+        0.5631,
+        0.5931,
+        0.6189
+      ],
+      "top_source": "2_crypto_basics.pdf"
+    },
+    {
+      "id": "cb-05",
+      "type": "answerable",
+      "question": "Why could the Soviet spy messages from the 1940s eventually be decrypted?",
+      "source": "2_crypto_basics.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.39216578006744385,
+      "distances": [
+        0.3922,
+        0.5305,
+        0.5394,
+        0.551,
+        0.574
+      ],
+      "top_source": "2_crypto_basics.pdf"
+    },
+    {
+      "id": "cb-06",
+      "type": "answerable",
+      "question": "Which attack lets the attacker pick messages and see how they get encrypted?",
+      "source": "2_crypto_basics.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4085,
+        0.4747,
+        0.543,
+        0.5442,
+        0.5463
+      ],
+      "top_source": "2_crypto_basics.pdf"
+    },
+    {
+      "id": "sc-01",
+      "type": "answerable",
+      "question": "What two design principles did Shannon propose for ciphers?",
+      "source": "3_stream_cipher.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.3681274652481079,
+      "distances": [
+        0.3681,
+        0.469,
+        0.5395,
+        0.5434,
+        0.548
+      ],
+      "top_source": "3_stream_cipher.pdf"
+    },
+    {
+      "id": "sc-02",
+      "type": "answerable",
+      "question": "How does A5/1 decide which registers move at each step?",
+      "source": "3_stream_cipher.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.3857163190841675,
+      "distances": [
+        0.3857,
+        0.409,
+        0.4121,
+        0.4943,
+        0.5063
+      ],
+      "top_source": "3_stream_cipher.pdf"
+    },
+    {
+      "id": "sc-03",
+      "type": "answerable",
+      "question": "Which cipher was used to encrypt calls on 2G phones?",
+      "source": "3_stream_cipher.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.39162057638168335,
+      "distances": [
+        0.3916,
+        0.4994,
+        0.5225,
+        0.5338,
+        0.5365
+      ],
+      "top_source": "3_stream_cipher.pdf"
+    },
+    {
+      "id": "sc-04",
+      "type": "answerable",
+      "question": "Why should the first bytes of RC4 output be thrown away?",
+      "source": "3_stream_cipher.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.548025369644165,
+      "distances": [
+        0.4948,
+        0.5093,
+        0.548,
+        0.565,
+        0.5668
+      ],
+      "top_source": "3_stream_cipher.pdf"
+    },
+    {
+      "id": "sc-05",
+      "type": "answerable",
+      "question": "What inputs does Salsa20 take to produce its keystream?",
+      "source": "3_stream_cipher.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.423761785030365,
+      "distances": [
+        0.4238,
+        0.4933,
+        0.5064,
+        0.5414,
+        0.5534
+      ],
+      "top_source": "3_stream_cipher.pdf"
+    },
+    {
+      "id": "sc-06",
+      "type": "answerable",
+      "question": "Which modern stream cipher is used in TLS 1.3?",
+      "source": "3_stream_cipher.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.38843345642089844,
+      "distances": [
+        0.3418,
+        0.3884,
+        0.4361,
+        0.4775,
+        0.4987
+      ],
+      "top_source": "3_stream_cipher.pdf"
+    },
+    {
+      "id": "bc-01",
+      "type": "answerable",
+      "question": "How does a Feistel cipher split each block before the rounds?",
+      "source": "4_block_cipher.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4062400460243225,
+      "distances": [
+        0.4062,
+        0.5096,
+        0.512,
+        0.5267,
+        0.5346
+      ],
+      "top_source": "4_block_cipher.pdf"
+    },
+    {
+      "id": "bc-02",
+      "type": "answerable",
+      "question": "How long is the DES key?",
+      "source": "4_block_cipher.pdf",
+      "first_hit_rank": 4,
+      "hit_distance": 0.5446017980575562,
+      "distances": [
+        0.4484,
+        0.4989,
+        0.5231,
+        0.5446,
+        0.5643
+      ],
+      "top_source": "4_block_cipher.pdf"
+    },
+    {
+      "id": "bc-03",
+      "type": "answerable",
+      "question": "Why were people suspicious that the NSA weakened DES?",
+      "source": "4_block_cipher.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.43989741802215576,
+      "distances": [
+        0.4399,
+        0.6468,
+        0.6518,
+        0.6611,
+        0.6682
+      ],
+      "top_source": "4_block_cipher.pdf"
+    },
+    {
+      "id": "bc-04",
+      "type": "answerable",
+      "question": "Why does 3DES use encrypt-decrypt-encrypt instead of encrypting three times?",
+      "source": "4_block_cipher.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4960200786590576,
+      "distances": [
+        0.496,
+        0.5864,
+        0.5993,
+        0.5998,
+        0.6186
+      ],
+      "top_source": "4_block_cipher.pdf"
+    },
+    {
+      "id": "bc-05",
+      "type": "answerable",
+      "question": "Why is encrypting twice with two keys not much stronger than encrypting once?",
+      "source": "4_block_cipher.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4504,
+        0.5029,
+        0.5145,
+        0.553,
+        0.5553
+      ],
+      "top_source": "5_block_cipher_integrity.pdf"
+    },
+    {
+      "id": "bc-06",
+      "type": "answerable",
+      "question": "What does a DES S-box do to its input?",
+      "source": "4_block_cipher.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4054773449897766,
+      "distances": [
+        0.4055,
+        0.4449,
+        0.5572,
+        0.6088,
+        0.6134
+      ],
+      "top_source": "4_block_cipher.pdf"
+    },
+    {
+      "id": "pf-01",
+      "type": "answerable",
+      "question": "What is the difference between latency and throughput?",
+      "source": "4_Performance.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.49337130784988403,
+      "distances": [
+        0.4934,
+        0.5386,
+        0.6149,
+        0.6428,
+        0.6444
+      ],
+      "top_source": "4_Performance.pdf"
+    },
+    {
+      "id": "pf-02",
+      "type": "answerable",
+      "question": "What does CPI mean when measuring CPU performance?",
+      "source": "4_Performance.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.3538392186164856,
+      "distances": [
+        0.3538,
+        0.4447,
+        0.4494,
+        0.4578,
+        0.5677
+      ],
+      "top_source": "4_Performance.pdf"
+    },
+    {
+      "id": "pf-03",
+      "type": "answerable",
+      "question": "What kinds of problems stop a pipeline from starting the next instruction?",
+      "source": "4_Performance.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.29281729459762573,
+      "distances": [
+        0.2928,
+        0.4279,
+        0.4299,
+        0.4439,
+        0.4487
+      ],
+      "top_source": "4_Performance.pdf"
+    },
+    {
+      "id": "pf-04",
+      "type": "answerable",
+      "question": "How can a processor avoid waiting for a value the previous instruction is still computing?",
+      "source": "4_Performance.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4555,
+        0.457,
+        0.5185,
+        0.5199,
+        0.5213
+      ],
+      "top_source": "16_Parallelism.pdf"
+    },
+    {
+      "id": "pf-05",
+      "type": "answerable",
+      "question": "Why are deep pipelines hurt more by wrong branch guesses?",
+      "source": "4_Performance.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.5212907791137695,
+      "distances": [
+        0.4626,
+        0.4835,
+        0.5213,
+        0.5764,
+        0.5925
+      ],
+      "top_source": "4_Performance.pdf"
+    },
+    {
+      "id": "bi-01",
+      "type": "answerable",
+      "question": "Why does an ECB-encrypted image still show the original picture?",
+      "source": "5_block_cipher_integrity.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.46890783309936523,
+      "distances": [
+        0.4689,
+        0.6293,
+        0.6689,
+        0.6873,
+        0.6924
+      ],
+      "top_source": "5_block_cipher_integrity.pdf"
+    },
+    {
+      "id": "bi-02",
+      "type": "answerable",
+      "question": "Does the IV in CBC mode need to be kept secret?",
+      "source": "5_block_cipher_integrity.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.5645054578781128,
+      "distances": [
+        0.5626,
+        0.5645,
+        0.6316,
+        0.6322,
+        0.6368
+      ],
+      "top_source": "6_public_key.pdf"
+    },
+    {
+      "id": "bi-03",
+      "type": "answerable",
+      "question": "How is a message authentication code computed with a block cipher?",
+      "source": "5_block_cipher_integrity.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5175,
+        0.5829,
+        0.5972,
+        0.6003,
+        0.6073
+      ],
+      "top_source": "4_block_cipher.pdf"
+    },
+    {
+      "id": "bi-04",
+      "type": "answerable",
+      "question": "Should encryption and the MAC use the same key?",
+      "source": "5_block_cipher_integrity.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.33048689365386963,
+      "distances": [
+        0.3305,
+        0.497,
+        0.5355,
+        0.5424,
+        0.5533
+      ],
+      "top_source": "5_block_cipher_integrity.pdf"
+    },
+    {
+      "id": "bi-05",
+      "type": "answerable",
+      "question": "What block and key sizes does AES support?",
+      "source": "5_block_cipher_integrity.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.41224682331085205,
+      "distances": [
+        0.4122,
+        0.5228,
+        0.5277,
+        0.5293,
+        0.5632
+      ],
+      "top_source": "5_block_cipher_integrity.pdf"
+    },
+    {
+      "id": "bi-06",
+      "type": "answerable",
+      "question": "Which block cipher mode lets you decrypt any block directly?",
+      "source": "5_block_cipher_integrity.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.484843373298645,
+      "distances": [
+        0.4653,
+        0.4811,
+        0.4848,
+        0.5077,
+        0.5467
+      ],
+      "top_source": "5_block_cipher_integrity.pdf"
+    },
+    {
+      "id": "da-01",
+      "type": "answerable",
+      "question": "Does C stop you from reading past the end of an array?",
+      "source": "6_data.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4366,
+        0.4639,
+        0.5119,
+        0.5135,
+        0.5202
+      ],
+      "top_source": "10.b_software.pdf"
+    },
+    {
+      "id": "da-02",
+      "type": "answerable",
+      "question": "Why does the compiler add empty bytes inside a struct?",
+      "source": "6_data.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4009,
+        0.453,
+        0.5064,
+        0.5221,
+        0.5486
+      ],
+      "top_source": "6_data.pdf"
+    },
+    {
+      "id": "da-03",
+      "type": "answerable",
+      "question": "How can I make a struct take less memory?",
+      "source": "6_data.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.3862,
+        0.4295,
+        0.4432,
+        0.4478,
+        0.4704
+      ],
+      "top_source": "6_data.pdf"
+    },
+    {
+      "id": "da-04",
+      "type": "answerable",
+      "question": "How much memory does a union take?",
+      "source": "6_data.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5801,
+        0.605,
+        0.6134,
+        0.6196,
+        0.6236
+      ],
+      "top_source": "16_Parallelism.pdf"
+    },
+    {
+      "id": "da-05",
+      "type": "answerable",
+      "question": "How does C know where a string ends?",
+      "source": "6_data.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4316224455833435,
+      "distances": [
+        0.4316,
+        0.4747,
+        0.5019,
+        0.5046,
+        0.5345
+      ],
+      "top_source": "6_data.pdf"
+    },
+    {
+      "id": "pk-01",
+      "type": "answerable",
+      "question": "What kind of math function makes public key cryptography possible?",
+      "source": "6_public_key.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4166,
+        0.5574,
+        0.5591,
+        0.5608,
+        0.5644
+      ],
+      "top_source": "6_public_key.pdf"
+    },
+    {
+      "id": "pk-02",
+      "type": "answerable",
+      "question": "How are RSA public and private keys generated?",
+      "source": "6_public_key.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.573,
+        0.5817,
+        0.589,
+        0.6036,
+        0.6245
+      ],
+      "top_source": "6_public_key.pdf"
+    },
+    {
+      "id": "pk-03",
+      "type": "answerable",
+      "question": "Is the knapsack cryptosystem still considered secure?",
+      "source": "6_public_key.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.42386579513549805,
+      "distances": [
+        0.4239,
+        0.4824,
+        0.5125,
+        0.5125,
+        0.5789
+      ],
+      "top_source": "6_public_key.pdf"
+    },
+    {
+      "id": "pk-04",
+      "type": "answerable",
+      "question": "How can large powers in RSA be computed without huge numbers?",
+      "source": "6_public_key.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4543483257293701,
+      "distances": [
+        0.4543,
+        0.5516,
+        0.5586,
+        0.5723,
+        0.6078
+      ],
+      "top_source": "6_public_key.pdf"
+    },
+    {
+      "id": "pk-05",
+      "type": "answerable",
+      "question": "How can RSA be protected when the possible messages are easy to guess?",
+      "source": "6_public_key.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.595698356628418,
+      "distances": [
+        0.5733,
+        0.5822,
+        0.5957,
+        0.6134,
+        0.6206
+      ],
+      "top_source": "6_public_key.pdf"
+    },
+    {
+      "id": "pk-06",
+      "type": "answerable",
+      "question": "When does a modular multiplicative inverse exist?",
+      "source": "6_public_key.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.51078200340271,
+      "distances": [
+        0.5108,
+        0.5159,
+        0.5908,
+        0.5917,
+        0.6347
+      ],
+      "top_source": "6_public_key.pdf"
+    },
+    {
+      "id": "sh-01",
+      "type": "answerable",
+      "question": "How can a customer be stopped from denying they placed a stock order?",
+      "source": "8_signature_hash.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.600558876991272,
+      "distances": [
+        0.6006,
+        0.723,
+        0.7492,
+        0.7825,
+        0.7842
+      ],
+      "top_source": "8_signature_hash.pdf"
+    },
+    {
+      "id": "sh-02",
+      "type": "answerable",
+      "question": "What is the main practical challenge of using public key crypto?",
+      "source": "8_signature_hash.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4381,
+        0.4646,
+        0.4654,
+        0.4868,
+        0.5223
+      ],
+      "top_source": "5_block_cipher_integrity.pdf"
+    },
+    {
+      "id": "sh-03",
+      "type": "answerable",
+      "question": "Who creates and signs digital certificates?",
+      "source": "8_signature_hash.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4893884062767029,
+      "distances": [
+        0.4894,
+        0.5345,
+        0.5878,
+        0.6175,
+        0.6576
+      ],
+      "top_source": "8_signature_hash.pdf"
+    },
+    {
+      "id": "sh-04",
+      "type": "answerable",
+      "question": "How do real systems combine public key and symmetric key encryption?",
+      "source": "8_signature_hash.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5309,
+        0.5481,
+        0.5486,
+        0.55,
+        0.5513
+      ],
+      "top_source": "17_basic_protocol.pdf"
+    },
+    {
+      "id": "sh-05",
+      "type": "answerable",
+      "question": "Why is MD5 no longer considered safe?",
+      "source": "8_signature_hash.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.5455648899078369,
+      "distances": [
+        0.5456,
+        0.6986,
+        0.7005,
+        0.7322,
+        0.7485
+      ],
+      "top_source": "8_signature_hash.pdf"
+    },
+    {
+      "id": "sh-06",
+      "type": "answerable",
+      "question": "Why should flipping one input bit change a hash completely?",
+      "source": "8_signature_hash.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.6267,
+        0.6343,
+        0.6435,
+        0.6552,
+        0.6561
+      ],
+      "top_source": "8_signature_hash.pdf"
+    },
+    {
+      "id": "sh-07",
+      "type": "answerable",
+      "question": "Why is simply prepending a key to the message a weak way to build an HMAC?",
+      "source": "8_signature_hash.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4368278384208679,
+      "distances": [
+        0.4368,
+        0.51,
+        0.5384,
+        0.573,
+        0.6398
+      ],
+      "top_source": "8_signature_hash.pdf"
+    },
+    {
+      "id": "dm-01",
+      "type": "answerable",
+      "question": "Why would a program need memory allocated at runtime?",
+      "source": "10_dynamic_mem_allocation.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4067828059196472,
+      "distances": [
+        0.4068,
+        0.4409,
+        0.4568,
+        0.4638,
+        0.4713
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "dm-02",
+      "type": "answerable",
+      "question": "What is internal fragmentation?",
+      "source": "10_dynamic_mem_allocation.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.40425580739974976,
+      "distances": [
+        0.4043,
+        0.5797,
+        0.6443,
+        0.6464,
+        0.6704
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "dm-03",
+      "type": "answerable",
+      "question": "How does free know how big a block is when it only gets a pointer?",
+      "source": "10_dynamic_mem_allocation.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.43369781970977783,
+      "distances": [
+        0.4305,
+        0.4337,
+        0.437,
+        0.4451,
+        0.4549
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "dm-04",
+      "type": "answerable",
+      "question": "How does the first fit strategy pick a free block?",
+      "source": "10_dynamic_mem_allocation.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.321,
+        0.5188,
+        0.5195,
+        0.5262,
+        0.5308
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "dm-05",
+      "type": "answerable",
+      "question": "How can a freed block be merged with the block before it in constant time?",
+      "source": "10_dynamic_mem_allocation.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5155,
+        0.5156,
+        0.5316,
+        0.5415,
+        0.548
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "dm-06",
+      "type": "answerable",
+      "question": "How does a segregated list allocator organize free blocks?",
+      "source": "10_dynamic_mem_allocation.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.3095328211784363,
+      "distances": [
+        0.289,
+        0.3095,
+        0.341,
+        0.3482,
+        0.3502
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "dm-07",
+      "type": "answerable",
+      "question": "What happens if I never free memory I allocated?",
+      "source": "10_dynamic_mem_allocation.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.49391651153564453,
+      "distances": [
+        0.4657,
+        0.4939,
+        0.5049,
+        0.5447,
+        0.5462
+      ],
+      "top_source": "10_dynamic_mem_allocation.pdf"
+    },
+    {
+      "id": "sb-01",
+      "type": "answerable",
+      "question": "Which C library functions commonly lead to buffer overflows?",
+      "source": "10.b_software.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.33810192346572876,
+      "distances": [
+        0.3381,
+        0.3762,
+        0.4143,
+        0.421,
+        0.4246
+      ],
+      "top_source": "10.b_software.pdf"
+    },
+    {
+      "id": "sb-02",
+      "type": "answerable",
+      "question": "What code does an attacker usually try to run after an overflow?",
+      "source": "10.b_software.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4874,
+        0.53,
+        0.5369,
+        0.5481,
+        0.5554
+      ],
+      "top_source": "10.b_software.pdf"
+    },
+    {
+      "id": "sb-03",
+      "type": "answerable",
+      "question": "How can a program detect that its stack was overwritten?",
+      "source": "10.b_software.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4032,
+        0.4527,
+        0.464,
+        0.4737,
+        0.4803
+      ],
+      "top_source": "10.a_software .pdf"
+    },
+    {
+      "id": "sb-04",
+      "type": "answerable",
+      "question": "How does randomizing memory addresses make exploits harder?",
+      "source": "10.b_software.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.45715004205703735,
+      "distances": [
+        0.438,
+        0.4572,
+        0.4758,
+        0.5151,
+        0.5196
+      ],
+      "top_source": "10.b_software.pdf"
+    },
+    {
+      "id": "sb-05",
+      "type": "answerable",
+      "question": "How can an attacker run system() without injecting any code?",
+      "source": "10.b_software.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5798,
+        0.5833,
+        0.6126,
+        0.6163,
+        0.6194
+      ],
+      "top_source": "12_malware.pdf"
+    },
+    {
+      "id": "sb-06",
+      "type": "answerable",
+      "question": "What is a time-of-check to time-of-use race condition?",
+      "source": "10.b_software.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.5390704274177551,
+      "distances": [
+        0.5391,
+        0.547,
+        0.5658,
+        0.5726,
+        0.5842
+      ],
+      "top_source": "10.b_software.pdf"
+    },
+    {
+      "id": "sb-07",
+      "type": "answerable",
+      "question": "Why is checking form input only in the browser not enough?",
+      "source": "10.b_software.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.610031247138977,
+      "distances": [
+        0.61,
+        0.6185,
+        0.6211,
+        0.6597,
+        0.6778
+      ],
+      "top_source": "10.b_software.pdf"
+    },
+    {
+      "id": "pr-01",
+      "type": "answerable",
+      "question": "What exactly is a process?",
+      "source": "11_process.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.30180060863494873,
+      "distances": [
+        0.3018,
+        0.3857,
+        0.4494,
+        0.4672,
+        0.4687
+      ],
+      "top_source": "11_process.pdf"
+    },
+    {
+      "id": "pr-02",
+      "type": "answerable",
+      "question": "What does the operating system do when it switches between programs?",
+      "source": "11_process.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.5361491441726685,
+      "distances": [
+        0.4603,
+        0.506,
+        0.5361,
+        0.5406,
+        0.5469
+      ],
+      "top_source": "11_process.pdf"
+    },
+    {
+      "id": "pr-03",
+      "type": "answerable",
+      "question": "How does a program ask the operating system to do something like open a file?",
+      "source": "11_process.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.3547,
+        0.3998,
+        0.4034,
+        0.4119,
+        0.4242
+      ],
+      "top_source": "13_File IO.pdf"
+    },
+    {
+      "id": "pr-04",
+      "type": "answerable",
+      "question": "How can a program tell whether it is the parent or the child after fork?",
+      "source": "11_process.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.31421124935150146,
+      "distances": [
+        0.3142,
+        0.366,
+        0.4076,
+        0.4242,
+        0.4279
+      ],
+      "top_source": "11_process.pdf"
+    },
+    {
+      "id": "pr-05",
+      "type": "answerable",
+      "question": "How does fork avoid copying all of the parent's memory?",
+      "source": "11_process.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.21901243925094604,
+      "distances": [
+        0.219,
+        0.2566,
+        0.2743,
+        0.3498,
+        0.393
+      ],
+      "top_source": "11_process.pdf"
+    },
+    {
+      "id": "pr-06",
+      "type": "answerable",
+      "question": "Why must a parent clean up a child process that has finished?",
+      "source": "11_process.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.4192968010902405,
+      "distances": [
+        0.4029,
+        0.4193,
+        0.4545,
+        0.4607,
+        0.4994
+      ],
+      "top_source": "11_process.pdf"
+    },
+    {
+      "id": "pr-07",
+      "type": "answerable",
+      "question": "How do I replace the current process with a different program?",
+      "source": "11_process.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.5118,
+        0.5256,
+        0.5289,
+        0.5354,
+        0.549
+      ],
+      "top_source": "11_process.pdf"
+    },
+    {
+      "id": "sm-01",
+      "type": "answerable",
+      "question": "What safer functions can replace strcpy and strcat?",
+      "source": "11_Software_Mitigation.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.42344146966934204,
+      "distances": [
+        0.3963,
+        0.4234,
+        0.4365,
+        0.4433,
+        0.4526
+      ],
+      "top_source": "7_More about C.pdf"
+    },
+    {
+      "id": "sm-02",
+      "type": "answerable",
+      "question": "What is fuzzing?",
+      "source": "11_Software_Mitigation.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.3942,
+        0.4074,
+        0.4293,
+        0.4499,
+        0.4713
+      ],
+      "top_source": "11_Software_Mitigation.pdf"
+    },
+    {
+      "id": "sm-03",
+      "type": "answerable",
+      "question": "How does mutation-based fuzzing create test inputs?",
+      "source": "11_Software_Mitigation.pdf",
+      "first_hit_rank": 2,
+      "hit_distance": 0.3483549952507019,
+      "distances": [
+        0.3414,
+        0.3484,
+        0.3888,
+        0.4101,
+        0.4251
+      ],
+      "top_source": "11_Software_Mitigation.pdf"
+    },
+    {
+      "id": "sm-04",
+      "type": "answerable",
+      "question": "What does branch coverage measure?",
+      "source": "11_Software_Mitigation.pdf",
+      "first_hit_rank": 5,
+      "hit_distance": 0.5896278619766235,
+      "distances": [
+        0.4811,
+        0.525,
+        0.5387,
+        0.5741,
+        0.5896
+      ],
+      "top_source": "11_Software_Mitigation.pdf"
+    },
+    {
+      "id": "sm-05",
+      "type": "answerable",
+      "question": "What was the main lesson from the VLC media player vulnerability?",
+      "source": "11_Software_Mitigation.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.44356846809387207,
+      "distances": [
+        0.4436,
+        0.4481,
+        0.4592,
+        0.464,
+        0.5736
+      ],
+      "top_source": "11_Software_Mitigation.pdf"
+    },
+    {
+      "id": "sm-06",
+      "type": "answerable",
+      "question": "How can a tool explore program paths without trying every concrete input?",
+      "source": "11_Software_Mitigation.pdf",
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.4898,
+        0.6132,
+        0.625,
+        0.6438,
+        0.6463
+      ],
+      "top_source": "11_Software_Mitigation.pdf"
+    },
+    {
+      "id": "mw-01",
+      "type": "answerable",
+      "question": "How does a computer virus spread?",
+      "source": "12_malware.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.4210679531097412,
+      "distances": [
+        0.3388,
+        0.3961,
+        0.4211,
+        0.4365,
+        0.4497
+      ],
+      "top_source": "12_malware.pdf"
+    },
+    {
+      "id": "mw-02",
+      "type": "answerable",
+      "question": "How does antivirus software recognize known viruses?",
+      "source": "12_malware.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.44746071100234985,
+      "distances": [
+        0.4475,
+        0.4585,
+        0.5161,
+        0.5381,
+        0.5395
+      ],
+      "top_source": "12_malware.pdf"
+    },
+    {
+      "id": "mw-03",
+      "type": "answerable",
+      "question": "How does metamorphic malware change itself each time it spreads?",
+      "source": "12_malware.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.3809084892272949,
+      "distances": [
+        0.3809,
+        0.4403,
+        0.4595,
+        0.5131,
+        0.5229
+      ],
+      "top_source": "12_malware.pdf"
+    },
+    {
+      "id": "mw-04",
+      "type": "answerable",
+      "question": "What is a rootkit?",
+      "source": "12_malware.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.2878277897834778,
+      "distances": [
+        0.2878,
+        0.3013,
+        0.4156,
+        0.4383,
+        0.5042
+      ],
+      "top_source": "12_malware.pdf"
+    },
+    {
+      "id": "mw-05",
+      "type": "answerable",
+      "question": "How did the Code Red worm choose which machines to attack?",
+      "source": "12_malware.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.3982049822807312,
+      "distances": [
+        0.3658,
+        0.3714,
+        0.3982,
+        0.4367,
+        0.4428
+      ],
+      "top_source": "12_malware.pdf"
+    },
+    {
+      "id": "mw-06",
+      "type": "answerable",
+      "question": "What was Stuxnet designed to attack?",
+      "source": "12_malware.pdf",
+      "first_hit_rank": 3,
+      "hit_distance": 0.5810145139694214,
+      "distances": [
+        0.4839,
+        0.4902,
+        0.581,
+        0.6159,
+        0.6239
+      ],
+      "top_source": "12_malware.pdf"
+    },
+    {
+      "id": "mw-07",
+      "type": "answerable",
+      "question": "What is a botnet made of?",
+      "source": "12_malware.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.43645209074020386,
+      "distances": [
+        0.4365,
+        0.488,
+        0.51,
+        0.552,
+        0.5916
+      ],
+      "top_source": "12_malware.pdf"
+    },
+    {
+      "id": "mw-08",
+      "type": "answerable",
+      "question": "What is a Trojan horse?",
+      "source": "12_malware.pdf",
+      "first_hit_rank": 1,
+      "hit_distance": 0.4012937545776367,
+      "distances": [
+        0.4013,
+        0.5901,
+        0.6302,
+        0.6454,
+        0.6582
+      ],
+      "top_source": "12_malware.pdf"
+    },
+    {
+      "id": "off-01",
+      "type": "off_topic",
+      "question": "explain indian politics",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.832,
+        0.8375,
+        0.8391,
+        0.8509,
+        0.8518
+      ],
+      "top_source": "17_basic_protocol.pdf"
+    },
+    {
+      "id": "off-02",
+      "type": "off_topic",
+      "question": "What is the capital of Australia?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8633,
+        0.872,
+        0.8836,
+        0.8849,
+        0.887
+      ],
+      "top_source": "10.a_software .pdf"
+    },
+    {
+      "id": "off-03",
+      "type": "off_topic",
+      "question": "How do I bake sourdough bread at home?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8324,
+        0.8326,
+        0.8358,
+        0.8428,
+        0.855
+      ],
+      "top_source": "10.b_software.pdf"
+    },
+    {
+      "id": "off-04",
+      "type": "off_topic",
+      "question": "Explain how photosynthesis works in plants",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.7472,
+        0.7501,
+        0.7519,
+        0.7526,
+        0.7566
+      ],
+      "top_source": "Java.pdf"
+    },
+    {
+      "id": "off-05",
+      "type": "off_topic",
+      "question": "Who won the football World Cup in 2018?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8307,
+        0.8365,
+        0.8495,
+        0.8499,
+        0.8512
+      ],
+      "top_source": "3_stream_cipher.pdf"
+    },
+    {
+      "id": "off-06",
+      "type": "off_topic",
+      "question": "Recommend a good romantic comedy movie for tonight",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8823,
+        0.8883,
+        0.8883,
+        0.8891,
+        0.8892
+      ],
+      "top_source": "2_crypto_basics.pdf"
+    },
+    {
+      "id": "off-07",
+      "type": "off_topic",
+      "question": "How often should I water a cactus?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8259,
+        0.8412,
+        0.8649,
+        0.8694,
+        0.8707
+      ],
+      "top_source": "13_web_security.pdf"
+    },
+    {
+      "id": "off-08",
+      "type": "off_topic",
+      "question": "What are the symptoms of a common cold?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.7337,
+        0.7859,
+        0.7887,
+        0.7964,
+        0.7982
+      ],
+      "top_source": "12_malware.pdf"
+    },
+    {
+      "id": "off-09",
+      "type": "off_topic",
+      "question": "What are the best hiking trails in Colorado?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.8024,
+        0.8038,
+        0.8139,
+        0.8349,
+        0.8457
+      ],
+      "top_source": "11_Software_Mitigation.pdf"
+    },
+    {
+      "id": "off-10",
+      "type": "off_topic",
+      "question": "How do I tie a tie?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.7594,
+        0.7709,
+        0.7782,
+        0.7964,
+        0.798
+      ],
+      "top_source": "17_basic_protocol.pdf"
+    },
+    {
+      "id": "off-11",
+      "type": "off_topic",
+      "question": "Give me a recipe for paneer butter masala",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.7935,
+        0.8088,
+        0.8204,
+        0.831,
+        0.8323
+      ],
+      "top_source": "3_stream_cipher.pdf"
+    },
+    {
+      "id": "off-12",
+      "type": "off_topic",
+      "question": "How many players are on a basketball team?",
+      "source": null,
+      "first_hit_rank": null,
+      "hit_distance": null,
+      "distances": [
+        0.6979,
+        0.7793,
+        0.7803,
+        0.7817,
+        0.8167
+      ],
+      "top_source": "12_Exceptional Control Flow.pdf"
+    }
+  ],
+  "retrieval_ms": [
+    5.7400420773774385,
+    5.989292054437101,
+    6.4286659471690655,
+    6.778583046980202,
+    7.027417072094977,
+    7.082291995175183,
+    7.187666953541338,
+    7.206666981801391,
+    7.22391705494374,
+    7.2699160082265735,
+    7.274833042174578,
+    7.311749970540404,
+    7.321333047002554,
+    7.352750049903989,
+    7.414416992105544,
+    7.455333019606769,
+    7.465124945156276,
+    7.539541926234961,
+    7.559416932053864,
+    7.561625097878277,
+    7.562417071312666,
+    7.695915992371738,
+    7.733542006462812,
+    7.777667022310197,
+    7.790292031131685,
+    7.85629206802696,
+    8.071459014900029,
+    8.10095900669694,
+    8.109792019240558,
+    8.140499936416745,
+    8.14537494443357,
+    8.298957953229547,
+    8.417499950155616,
+    8.446624968200922,
+    8.498250041157007,
+    8.582749986089766,
+    8.598583051934838,
+    8.695249911397696,
+    8.801165968179703,
+    8.909667027182877,
+    9.020750061608851,
+    9.102000040002167,
+    9.103832999244332,
+    9.156708023510873,
+    9.172250051051378,
+    9.49866697192192,
+    9.579208912327886,
+    9.6176250372082,
+    9.625792037695646,
+    9.658540948294103,
+    9.743541944772005,
+    9.783625020645559,
+    9.86008404288441,
+    9.866540902294219,
+    9.909125044941902,
+    9.909957996569574,
+    9.914625086821616,
+    9.91950009483844,
+    9.932957938872278,
+    10.066124959848821,
+    10.136791970580816,
+    10.21624996792525,
+    10.239749914035201,
+    10.240542003884912,
+    10.28408296406269,
+    10.306374984793365,
+    10.365040972828865,
+    10.398332960903645,
+    10.497750015929341,
+    10.51425002515316,
+    10.634500067681074,
+    10.639375075697899,
+    10.74449997395277,
+    10.745125007815659,
+    10.826166020706296,
+    10.846624965779483,
+    10.872417013160884,
+    10.883375070989132,
+    10.970500065013766,
+    11.065167025662959,
+    11.076917056925595,
+    11.155790998600423,
+    11.183041031472385,
+    11.18354091886431,
+    11.184124974533916,
+    11.200999957509339,
+    11.210958939045668,
+    11.228375020436943,
+    11.229000054299831,
+    11.854832991957664,
+    12.001416995190084,
+    12.147667002864182,
+    12.16029201168567,
+    12.20024994108826,
+    12.266999925486743,
+    12.467292021028697,
+    12.550625018775463,
+    12.618709006346762,
+    12.709124945104122,
+    13.226791052147746,
+    15.224165981635451,
+    16.981041990220547,
+    18.27387500088662,
+    18.72241694945842,
+    19.026666996069252,
+    19.479500013403594,
+    20.35624999552965,
+    21.517292014323175,
+    21.85799996368587,
+    22.19958300702274,
+    22.2752500558272,
+    22.660042042843997,
+    23.11266597826034,
+    24.071540916338563,
+    24.102583061903715,
+    24.56891699694097,
+    25.090749957598746,
+    26.19358303491026,
+    26.276083081029356,
+    27.041499968618155,
+    41.28858295734972,
+    71.27641700208187
+  ],
+  "llm": []
+}
